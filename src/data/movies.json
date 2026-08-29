@@ -1,0 +1,2225 @@
+[
+  {
+    "id": 1,
+    "language": "Marathi",
+    "title": "Shwaas",
+    "hero": "Arun Nalawade; Sandip Pathak",
+    "heroine": "Ashwini Giri",
+    "songs": "-",
+    "dialogue": "आयुष्य म्हणजे काय?"
+  },
+  {
+    "id": 2,
+    "language": "Marathi",
+    "title": "Natrang",
+    "hero": "Atul Kulkarni; Sonali Kulkarni",
+    "heroine": "Sonali Kulkarni",
+    "songs": "Apsara Aali; Khel Mandala",
+    "dialogue": "नाच म्हणजे फक्त नाच नाही."
+  },
+  {
+    "id": 3,
+    "language": "Marathi",
+    "title": "Sairat",
+    "hero": "Akash Thosar",
+    "heroine": "Rinku Rajguru",
+    "songs": "Yad Lagla; Zingat",
+    "dialogue": "प्रेमात सगळं माफ असतं."
+  },
+  {
+    "id": 4,
+    "language": "Marathi",
+    "title": "Duniyadari",
+    "hero": "Swapnil Joshi; Ankush Chaudhari",
+    "heroine": "Urmila Kothare; Sai Tamhankar",
+    "songs": "Deva Tujhya Gabharyala; Tik Tik Vajate Dokyat",
+    "dialogue": "मैत्री म्हणजे जीवाला जीव देणं."
+  },
+  {
+    "id": 5,
+    "language": "Marathi",
+    "title": "Lai Bhaari",
+    "hero": "Riteish Deshmukh",
+    "heroine": "Radhika Apte",
+    "songs": "Mala Ved Lagale; Jeev Rangla",
+    "dialogue": "आम्ही रांगडे आहोत."
+  },
+  {
+    "id": 6,
+    "language": "Marathi",
+    "title": "Timepass",
+    "hero": "Prathamesh Parab",
+    "heroine": "Ketaki Mategaonkar",
+    "songs": "Mala Ved Lagale; Mala Jau De",
+    "dialogue": "प्रेम म्हणजे प्रेम असतं."
+  },
+  {
+    "id": 7,
+    "language": "Marathi",
+    "title": "Timepass 2",
+    "hero": "Priyadarshan Jadhav",
+    "heroine": "Priya Bapat",
+    "songs": "Prem He; Ka Re Durava",
+    "dialogue": "-"
+  },
+  {
+    "id": 8,
+    "language": "Marathi",
+    "title": "Mumbai-Pune-Mumbai",
+    "hero": "Swapnil Joshi",
+    "heroine": "Mukta Barve",
+    "songs": "Kadhi Tu; Saanjh",
+    "dialogue": "-"
+  },
+  {
+    "id": 9,
+    "language": "Marathi",
+    "title": "Mumbai-Pune-Mumbai 2",
+    "hero": "Swapnil Joshi",
+    "heroine": "Mukta Barve",
+    "songs": "Aala Holicha Sar; Olya Sanjveli",
+    "dialogue": "-"
+  },
+  {
+    "id": 10,
+    "language": "Marathi",
+    "title": "Killa",
+    "hero": "Archit Deodhar",
+    "heroine": "Amruta Subhash",
+    "songs": "-",
+    "dialogue": "कधी कधी मोठं होणं म्हणजे दूर जाणं."
+  },
+  {
+    "id": 11,
+    "language": "Marathi",
+    "title": "Harishchandrachi Factory",
+    "hero": "Nandu Madhav",
+    "heroine": "Vibhawari Deshpande",
+    "songs": "-",
+    "dialogue": "आपण सिनेमा बनवणार!"
+  },
+  {
+    "id": 12,
+    "language": "Marathi",
+    "title": "Deool",
+    "hero": "Girish Kulkarni",
+    "heroine": "Sonali Kulkarni",
+    "songs": "Morya Morya",
+    "dialogue": "-"
+  },
+  {
+    "id": 13,
+    "language": "Marathi",
+    "title": "Katyar Kaljat Ghusali",
+    "hero": "Subodh Bhave; Sachin Pilgaonkar",
+    "heroine": "Mrunal Kulkarni",
+    "songs": "Sur Niragas Ho; Ghei Chhand Makarand",
+    "dialogue": "-"
+  },
+  {
+    "id": 14,
+    "language": "Marathi",
+    "title": "Ani... Dr. Kashinath Ghanekar",
+    "hero": "Subodh Bhave",
+    "heroine": "Vaidehi Parshurami",
+    "songs": "Bharari; Natyachhata",
+    "dialogue": "-"
+  },
+  {
+    "id": 15,
+    "language": "Marathi",
+    "title": "Natsamrat",
+    "hero": "Nana Patekar",
+    "heroine": "Medha Manjrekar",
+    "songs": "-",
+    "dialogue": "कुणी घर देता का घर?"
+  },
+  {
+    "id": 16,
+    "language": "Marathi",
+    "title": "Vihir",
+    "hero": "Girish Kulkarni",
+    "heroine": "Madan Deodhar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 17,
+    "language": "Marathi",
+    "title": "Fandry",
+    "hero": "Soham Shah",
+    "heroine": "Rajeshwari Kharat",
+    "songs": "-",
+    "dialogue": "काळं म्हणजे काय?"
+  },
+  {
+    "id": 18,
+    "language": "Marathi",
+    "title": "Court",
+    "hero": "Vira Sathidar",
+    "heroine": "Geetanjali Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 19,
+    "language": "Marathi",
+    "title": "Valu",
+    "hero": "Dilip Prabhavalkar",
+    "heroine": "Bharti Achrekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 20,
+    "language": "Marathi",
+    "title": "Jogwa",
+    "hero": "Upendra Limaye",
+    "heroine": "Priya Berde",
+    "songs": "Jeev Rangla; Jivala Rangala",
+    "dialogue": "-"
+  },
+  {
+    "id": 21,
+    "language": "Marathi",
+    "title": "Dombivali Fast",
+    "hero": "Sandeep Kulkarni",
+    "heroine": "Shilpa Tulaskar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 22,
+    "language": "Marathi",
+    "title": "Dagdabai Chi Chawl",
+    "hero": "Makrand Anaspure",
+    "heroine": "Upasana Haldar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 23,
+    "language": "Marathi",
+    "title": "Pak Pak Pakaak",
+    "hero": "Nana Patekar",
+    "heroine": "Jyoti Subhash",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 24,
+    "language": "Marathi",
+    "title": "De Dhakka",
+    "hero": "Makarand Anaspure",
+    "heroine": "Medha Manjrekar",
+    "songs": "De Dhakka",
+    "dialogue": "-"
+  },
+  {
+    "id": 25,
+    "language": "Marathi",
+    "title": "Navra Maza Navsacha",
+    "hero": "Sachin Pilgaonkar",
+    "heroine": "Supriya Pilgaonkar",
+    "songs": "Kombdi Palali",
+    "dialogue": "-"
+  },
+  {
+    "id": 26,
+    "language": "Marathi",
+    "title": "Ashi Hi Banwa Banwi",
+    "hero": "Sachin Pilgaonkar; Ashok Saraf",
+    "heroine": "Nivedita Saraf; Varsha Usgaonkar",
+    "songs": "Dhagala Lagali Kala",
+    "dialogue": "धनंजय माने इथेच राहतात का?"
+  },
+  {
+    "id": 27,
+    "language": "Marathi",
+    "title": "Ek Daav Bhutacha",
+    "hero": "Ashok Saraf",
+    "heroine": "-",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 28,
+    "language": "Marathi",
+    "title": "Zapatlela",
+    "hero": "Dilip Prabhavalkar",
+    "heroine": "Mahesh Kothare",
+    "songs": "Deva Shree Ganesha; Timbaak Tu",
+    "dialogue": "मकड्या!"
+  },
+  {
+    "id": 29,
+    "language": "Marathi",
+    "title": "Zapatlela 2",
+    "hero": "Makarand Anaspure",
+    "heroine": "Sonalee Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 30,
+    "language": "Marathi",
+    "title": "Thartharat",
+    "hero": "Laxmikant Berde",
+    "heroine": "Varsha Usgaonkar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 31,
+    "language": "Marathi",
+    "title": "Kunku",
+    "hero": "Keshav Datar",
+    "heroine": "Durga Khote",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 32,
+    "language": "Marathi",
+    "title": "Sinhasan",
+    "hero": "Nilu Phule",
+    "heroine": "Sushma Shiromani",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 33,
+    "language": "Marathi",
+    "title": "Samna",
+    "hero": "Nilu Phule",
+    "heroine": "Smita Patil",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 34,
+    "language": "Marathi",
+    "title": "Umbartha",
+    "hero": "Girish Karnad",
+    "heroine": "Smita Patil",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 35,
+    "language": "Marathi",
+    "title": "Jait Re Jait",
+    "hero": "Dr. Shriram Lagoo",
+    "heroine": "Smita Patil",
+    "songs": "Jait Re Jait",
+    "dialogue": "-"
+  },
+  {
+    "id": 36,
+    "language": "Marathi",
+    "title": "Pinjra",
+    "hero": "Sandhya; Krishnakant Dalvi",
+    "heroine": "Sandhya",
+    "songs": "Mala Lagli Kunachi Uchki",
+    "dialogue": "-"
+  },
+  {
+    "id": 37,
+    "language": "Marathi",
+    "title": "Ek Hazarachi Note",
+    "hero": "Usha Naik",
+    "heroine": "Sandeep Pathak",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 38,
+    "language": "Marathi",
+    "title": "Astu",
+    "hero": "Irawati Harshe",
+    "heroine": "Milind Soman",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 39,
+    "language": "Marathi",
+    "title": "Kaksparsh",
+    "hero": "Sachin Khedekar",
+    "heroine": "Priya Bapat",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 40,
+    "language": "Marathi",
+    "title": "Aajcha Divas Majha",
+    "hero": "Sachin Khedekar",
+    "heroine": "Nina Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 41,
+    "language": "Marathi",
+    "title": "Shala",
+    "hero": "Dilip Prabhavalkar",
+    "heroine": "Ankita Thakur",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 42,
+    "language": "Marathi",
+    "title": "Faster Fene",
+    "hero": "Amey Wagh",
+    "heroine": "Parna Pethe",
+    "songs": "-",
+    "dialogue": "फाफे!"
+  },
+  {
+    "id": 43,
+    "language": "Marathi",
+    "title": "Faster Fene 2",
+    "hero": "Amey Wagh",
+    "heroine": "Gauri Ingawale",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 44,
+    "language": "Marathi",
+    "title": "Cycle",
+    "hero": "Prakash Jadhav",
+    "heroine": "Hrishikesh Joshi",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 45,
+    "language": "Marathi",
+    "title": "Naal",
+    "hero": "Shreenivas Pokale",
+    "heroine": "Devika Daftardar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 46,
+    "language": "Marathi",
+    "title": "Naal 2",
+    "hero": "Shreenivas Pokale",
+    "heroine": "Devika Daftardar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 47,
+    "language": "Marathi",
+    "title": "Prawaas",
+    "hero": "Ashok Saraf",
+    "heroine": "Padmini Kolhapure",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 48,
+    "language": "Marathi",
+    "title": "June",
+    "hero": "Neha Pendse",
+    "heroine": "Siddharth Menon",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 49,
+    "language": "Marathi",
+    "title": "Anandi Gopal",
+    "hero": "Lalit Prabhakar",
+    "heroine": "Bhagyashree Mote",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 50,
+    "language": "Marathi",
+    "title": "Panipat",
+    "hero": "Arjun Kapoor",
+    "heroine": "Kriti Sanon",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 51,
+    "language": "Marathi",
+    "title": "Mee Sindhutai Sapkal",
+    "hero": "Upendra Limaye",
+    "heroine": "Jyoti Chandekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 52,
+    "language": "Marathi",
+    "title": "Balak Palak",
+    "hero": "Subodh Bhave",
+    "heroine": "Bhagyashree Mote",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 53,
+    "language": "Marathi",
+    "title": "Dhadak",
+    "hero": "Ritesh Deshmukh",
+    "heroine": "Sonali Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 54,
+    "language": "Marathi",
+    "title": "Ranjan",
+    "hero": "Bharat Jadhav",
+    "heroine": "Siddharth Chandekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 55,
+    "language": "Marathi",
+    "title": "Mumbai Time",
+    "hero": "Vaibhav Tatwawaadi",
+    "heroine": "Prarthana Behere",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 56,
+    "language": "Marathi",
+    "title": "Premachi Goshta",
+    "hero": "Atul Kulkarni",
+    "heroine": "Sagarika Ghatge",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 57,
+    "language": "Marathi",
+    "title": "Mitwaa",
+    "hero": "Swapnil Joshi",
+    "heroine": "Prarthana Behere",
+    "songs": "Saavar Re",
+    "dialogue": "-"
+  },
+  {
+    "id": 58,
+    "language": "Marathi",
+    "title": "Aga Bai Arechyaa",
+    "hero": "Upendra Limaye",
+    "heroine": "Usha Nadkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 59,
+    "language": "Marathi",
+    "title": "Aga Bai Arechyaa 2",
+    "hero": "Sonalee Kulkarni",
+    "heroine": "Prasad Oak",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 60,
+    "language": "Marathi",
+    "title": "Panghrun",
+    "hero": "Gauri Ingawale",
+    "heroine": "Girish Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 61,
+    "language": "Marathi",
+    "title": "Vajandaar",
+    "hero": "Siddharth Jadhav",
+    "heroine": "Manava Naik",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 62,
+    "language": "Marathi",
+    "title": "Kshan",
+    "hero": "Sachin Khedekar",
+    "heroine": "Kavita Lad",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 63,
+    "language": "Marathi",
+    "title": "Ghar Banduk Biryani",
+    "hero": "Akash Thosar",
+    "heroine": "Sayaji Shinde",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 64,
+    "language": "Marathi",
+    "title": "Ved",
+    "hero": "Riteish Deshmukh",
+    "heroine": "Genelia D'Souza",
+    "songs": "Ved Tujha; Sukh Kalale",
+    "dialogue": "-"
+  },
+  {
+    "id": 65,
+    "language": "Marathi",
+    "title": "Ved Laavi Jeeva",
+    "hero": "-",
+    "heroine": "-",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 66,
+    "language": "Marathi",
+    "title": "Vedaat Marathe Veer Daudale Saat",
+    "hero": "Akshay Kumar",
+    "heroine": "Pravin Tarde",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 67,
+    "language": "Marathi",
+    "title": "Subhedar",
+    "hero": "Mrunal Kulkarni",
+    "heroine": "Chinmay Mandlekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 68,
+    "language": "Marathi",
+    "title": "Pawankhind",
+    "hero": "Mrunal Kulkarni",
+    "heroine": "Ajay Purkar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 69,
+    "language": "Marathi",
+    "title": "Sher Shivraj",
+    "hero": "Mrinal Kulkarni",
+    "heroine": "Chinmay Mandlekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 70,
+    "language": "Marathi",
+    "title": "Fatteshikast",
+    "hero": "Mrinal Kulkarni",
+    "heroine": "Chinmay Mandlekar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 71,
+    "language": "Marathi",
+    "title": "Farzand",
+    "hero": "Mrinal Kulkarni",
+    "heroine": "Ankit Mohan",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 72,
+    "language": "Marathi",
+    "title": "Jung Jauhar",
+    "hero": "Upendra Limaye",
+    "heroine": "-",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 73,
+    "language": "Marathi",
+    "title": "Sarsenapati Hambirrao",
+    "hero": "Pravin Tarde",
+    "heroine": "Gauri Ingawale",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 74,
+    "language": "Marathi",
+    "title": "Raundal",
+    "hero": "Bhausaheb Shinde",
+    "heroine": "Chaitanya Deshpande",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 75,
+    "language": "Marathi",
+    "title": "Takatak",
+    "hero": "Prathamesh Parab",
+    "heroine": "Ritika Shrotri",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 76,
+    "language": "Marathi",
+    "title": "Takatak 2",
+    "hero": "Prathamesh Parab",
+    "heroine": "Pranali Bhalerao",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 77,
+    "language": "Marathi",
+    "title": "Boyz",
+    "hero": "Sumant Shinde",
+    "heroine": "Parth Bhalerao",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 78,
+    "language": "Marathi",
+    "title": "Boyz 2",
+    "hero": "Parth Bhalerao",
+    "heroine": "Ritika Shrotri",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 79,
+    "language": "Marathi",
+    "title": "Boyz 3",
+    "hero": "Parth Bhalerao",
+    "heroine": "Vidula Chougule",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 80,
+    "language": "Marathi",
+    "title": "Hawa Hawai",
+    "hero": "Upendra Limaye",
+    "heroine": "Mukti Mohan",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 81,
+    "language": "Marathi",
+    "title": "Muramba",
+    "hero": "Amey Wagh",
+    "heroine": "Mithila Palkar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 82,
+    "language": "Marathi",
+    "title": "Gulabjaam",
+    "hero": "Siddharth Chandekar",
+    "heroine": "Sonali Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 83,
+    "language": "Marathi",
+    "title": "Double Seat",
+    "hero": "Ankush Chaudhari",
+    "heroine": "Mukta Barve",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 84,
+    "language": "Marathi",
+    "title": "Mumbai Pune Mumbai 3",
+    "hero": "Swapnil Joshi",
+    "heroine": "Mukta Barve",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 85,
+    "language": "Marathi",
+    "title": "Welcome Zindagi",
+    "hero": "Swapnil Joshi",
+    "heroine": "Amruta Khanvilkar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 86,
+    "language": "Marathi",
+    "title": "Timepass 3",
+    "hero": "Prathamesh Parab",
+    "heroine": "Hruta Durgule",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 87,
+    "language": "Marathi",
+    "title": "Aapla Maanus",
+    "hero": "Nana Patekar",
+    "heroine": "Iravati Harshe",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 88,
+    "language": "Marathi",
+    "title": "Ventilator",
+    "hero": "Ashutosh Gowariker",
+    "heroine": "Jitendra Joshi",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 89,
+    "language": "Marathi",
+    "title": "Aamhi Doghi",
+    "hero": "Priya Bapat",
+    "heroine": "Mukta Barve",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 90,
+    "language": "Marathi",
+    "title": "Photo Prem",
+    "hero": "Neena Kulkarni",
+    "heroine": "Suhas Joshi",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 91,
+    "language": "Marathi",
+    "title": "Dhurala",
+    "hero": "Ankush Chaudhari",
+    "heroine": "Sai Tamhankar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 92,
+    "language": "Marathi",
+    "title": "Jhimma",
+    "hero": "Sonalee Kulkarni",
+    "heroine": "Mrunal Kulkarni",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 93,
+    "language": "Marathi",
+    "title": "Jhimma 2",
+    "hero": "Sonalee Kulkarni",
+    "heroine": "Sayali Sanjeev",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 94,
+    "language": "Marathi",
+    "title": "Baipan Bhari Deva",
+    "hero": "Shreya Bugde",
+    "heroine": "Rohini Hattangadi",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 95,
+    "language": "Marathi",
+    "title": "Aatmapamphlet",
+    "hero": "Om Bendkhale",
+    "heroine": "Bhagyashree Limaye",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 96,
+    "language": "Marathi",
+    "title": "Zombivli",
+    "hero": "Amey Wagh",
+    "heroine": "Lalit Prabhakar",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 97,
+    "language": "Marathi",
+    "title": "Bai Pan Bhari Deva",
+    "hero": "Vandana Gupte",
+    "heroine": "Rohini Hattangadi",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 98,
+    "language": "Marathi",
+    "title": "Kaasav",
+    "hero": "Alok Rajwade",
+    "heroine": "Iravati Harshe",
+    "songs": "-",
+    "dialogue": "-"
+  },
+  {
+    "id": 99,
+    "language": "Hindi",
+    "title": "Sholay",
+    "hero": "Amitabh Bachchan; Dharmendra",
+    "heroine": "Hema Malini; Jaya Bachchan",
+    "songs": "Yeh Dosti; Mehbooba Mehbooba",
+    "dialogue": "Kitne aadmi the?"
+  },
+  {
+    "id": 100,
+    "language": "Hindi",
+    "title": "3 Idiots",
+    "hero": "Aamir Khan; R. Madhavan; Sharman Joshi",
+    "heroine": "Kareena Kapoor",
+    "songs": "All Is Well; Give Me Some Sunshine",
+    "dialogue": "All is well!"
+  },
+  {
+    "id": 101,
+    "language": "Hindi",
+    "title": "Dangal",
+    "hero": "Aamir Khan",
+    "heroine": "Fatima Sana Shaikh; Sanya Malhotra",
+    "songs": "Dhaakad; Haanikaarak Bapu",
+    "dialogue": "Mhari chhoriyan chhoron se kam hain ke?"
+  },
+  {
+    "id": 102,
+    "language": "Hindi",
+    "title": "Lagaan",
+    "hero": "Aamir Khan",
+    "heroine": "Gracy Singh",
+    "songs": "Mitwa; Radha Kaise Na Jale",
+    "dialogue": "Teen guna lagaan dena padega."
+  },
+  {
+    "id": 103,
+    "language": "Hindi",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Kajol",
+    "songs": "Tujhe Dekha To; Mehndi Laga Ke Rakhna",
+    "dialogue": "Bade bade deshon mein..."
+  },
+  {
+    "id": 104,
+    "language": "Hindi",
+    "title": "Kuch Kuch Hota Hai",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Kajol; Rani Mukerji",
+    "songs": "Kuch Kuch Hota Hai; Koi Mil Gaya",
+    "dialogue": "Pyaar dosti hai."
+  },
+  {
+    "id": 105,
+    "language": "Hindi",
+    "title": "Kabhi Khushi Kabhie Gham",
+    "hero": "Shah Rukh Khan; Amitabh Bachchan",
+    "heroine": "Kajol; Kareena Kapoor",
+    "songs": "Bole Chudiyan; Suraj Hua Maddham",
+    "dialogue": "Keh diya na, bas keh diya."
+  },
+  {
+    "id": 106,
+    "language": "Hindi",
+    "title": "Kal Ho Naa Ho",
+    "hero": "Shah Rukh Khan; Saif Ali Khan",
+    "heroine": "Preity Zinta",
+    "songs": "Kal Ho Naa Ho; Pretty Woman",
+    "dialogue": "Aaj... ek hansi aur baant lo."
+  },
+  {
+    "id": 107,
+    "language": "Hindi",
+    "title": "Don",
+    "hero": "Amitabh Bachchan",
+    "heroine": "Zeenat Aman",
+    "songs": "Yeh Mera Dil; Khaike Paan Banaraswala",
+    "dialogue": "Don ko pakadna mushkil hi nahi..."
+  },
+  {
+    "id": 108,
+    "language": "Hindi",
+    "title": "Zanjeer",
+    "hero": "Amitabh Bachchan",
+    "heroine": "Jaya Bhaduri",
+    "songs": "Yaari Hai Imaan Mera",
+    "dialogue": "Yeh police station hai."
+  },
+  {
+    "id": 109,
+    "language": "Hindi",
+    "title": "Deewaar",
+    "hero": "Amitabh Bachchan; Shashi Kapoor",
+    "heroine": "Neetu Singh; Parveen Babi",
+    "songs": "Kehdoon Tumhe; Main Aaj Azaad Hoon",
+    "dialogue": "Mere paas maa hai."
+  },
+  {
+    "id": 110,
+    "language": "Hindi",
+    "title": "Agneepath",
+    "hero": "Amitabh Bachchan",
+    "heroine": "Madhavi",
+    "songs": "Ganpati Apne Gaon Chale",
+    "dialogue": "Vijay Dinanath Chauhan."
+  },
+  {
+    "id": 111,
+    "language": "Hindi",
+    "title": "Mr. India",
+    "hero": "Anil Kapoor",
+    "heroine": "Sridevi",
+    "songs": "Hawa Hawaii; Kate Nahi Kat Te",
+    "dialogue": "Mogambo khush hua!"
+  },
+  {
+    "id": 112,
+    "language": "Hindi",
+    "title": "Nayak",
+    "hero": "Anil Kapoor",
+    "heroine": "Rani Mukerji",
+    "songs": "Chalo Chale Mitwa",
+    "dialogue": "Ek aadmi..."
+  },
+  {
+    "id": 113,
+    "language": "Hindi",
+    "title": "Munna Bhai M.B.B.S.",
+    "hero": "Sanjay Dutt",
+    "heroine": "Gracy Singh",
+    "songs": "M Bole Toh; Apun Jaise Tapori",
+    "dialogue": "Gandhigiri."
+  },
+  {
+    "id": 114,
+    "language": "Hindi",
+    "title": "Lage Raho Munna Bhai",
+    "hero": "Sanjay Dutt",
+    "heroine": "Vidya Balan",
+    "songs": "Pal Pal Har Pal; Lage Raho Munna Bhai",
+    "dialogue": "Gandhigiri zindabad!"
+  },
+  {
+    "id": 115,
+    "language": "Hindi",
+    "title": "PK",
+    "hero": "Aamir Khan",
+    "heroine": "Anushka Sharma",
+    "songs": "Bhagwan Hai Kahan Re Tu; Chaar Kadam",
+    "dialogue": "Humka lagta hai humka..."
+  },
+  {
+    "id": 116,
+    "language": "Hindi",
+    "title": "Taare Zameen Par",
+    "hero": "Aamir Khan",
+    "heroine": "Tisca Chopra",
+    "songs": "Maa; Bum Bum Bole",
+    "dialogue": "Har bachcha special hota hai."
+  },
+  {
+    "id": 117,
+    "language": "Hindi",
+    "title": "Rang De Basanti",
+    "hero": "Aamir Khan",
+    "heroine": "Soha Ali Khan",
+    "songs": "Rang De Basanti; Luka Chuppi",
+    "dialogue": "Koi bhi desh perfect nahi hota."
+  },
+  {
+    "id": 118,
+    "language": "Hindi",
+    "title": "Dil Chahta Hai",
+    "hero": "Aamir Khan; Saif Ali Khan; Akshaye Khanna",
+    "heroine": "Preity Zinta; Dimple Kapadia",
+    "songs": "Dil Chahta Hai; Jaane Kyon",
+    "dialogue": "Kehte hain ki dil chahta hai."
+  },
+  {
+    "id": 119,
+    "language": "Hindi",
+    "title": "Zindagi Na Milegi Dobara",
+    "hero": "Hrithik Roshan; Farhan Akhtar; Abhay Deol",
+    "heroine": "Katrina Kaif; Kalki Koechlin",
+    "songs": "Senorita; Ik Junoon",
+    "dialogue": "Seize the day."
+  },
+  {
+    "id": 120,
+    "language": "Hindi",
+    "title": "Rockstar",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Nargis Fakhri",
+    "songs": "Kun Faya Kun; Sadda Haq",
+    "dialogue": "Jo bhi main kehna chahoon..."
+  },
+  {
+    "id": 121,
+    "language": "Hindi",
+    "title": "Barfi!",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Priyanka Chopra; Ileana D'Cruz",
+    "songs": "Aashiyan; Phir Le Aya Dil",
+    "dialogue": "-"
+  },
+  {
+    "id": 122,
+    "language": "Hindi",
+    "title": "Yeh Jawaani Hai Deewani",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Deepika Padukone",
+    "songs": "Badtameez Dil; Kabira",
+    "dialogue": "Kuch logon ke saath sirf waqt bitane se hi..."
+  },
+  {
+    "id": 123,
+    "language": "Hindi",
+    "title": "Tamasha",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Deepika Padukone",
+    "songs": "Agar Tum Saath Ho; Matargashti",
+    "dialogue": "Stories are everywhere."
+  },
+  {
+    "id": 124,
+    "language": "Hindi",
+    "title": "Wake Up Sid",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Konkona Sen Sharma",
+    "songs": "Iktara; Kya Karoon",
+    "dialogue": "Life is all about..."
+  },
+  {
+    "id": 125,
+    "language": "Hindi",
+    "title": "Kabir Singh",
+    "hero": "Shahid Kapoor",
+    "heroine": "Kiara Advani",
+    "songs": "Bekhayali; Tujhe Kitna Chahne Lage",
+    "dialogue": "Kaun hai woh?"
+  },
+  {
+    "id": 126,
+    "language": "Hindi",
+    "title": "Jab We Met",
+    "hero": "Shahid Kapoor",
+    "heroine": "Kareena Kapoor",
+    "songs": "Tum Se Hi; Mauja Hi Mauja",
+    "dialogue": "Main apni favorite hoon!"
+  },
+  {
+    "id": 127,
+    "language": "Hindi",
+    "title": "Haider",
+    "hero": "Shahid Kapoor",
+    "heroine": "Shraddha Kapoor; Tabu",
+    "songs": "Bismil; Aao Na",
+    "dialogue": "Hum hain ki hum nahi."
+  },
+  {
+    "id": 128,
+    "language": "Hindi",
+    "title": "Omkara",
+    "hero": "Ajay Devgn",
+    "heroine": "Kareena Kapoor",
+    "songs": "Naina; Beedi",
+    "dialogue": "-"
+  },
+  {
+    "id": 129,
+    "language": "Hindi",
+    "title": "Drishyam",
+    "hero": "Ajay Devgn",
+    "heroine": "Shriya Saran",
+    "songs": "Kabhi Yaadon Mein; Carbon Copy",
+    "dialogue": "October mein 2 aur 3 ko kya hua tha?"
+  },
+  {
+    "id": 130,
+    "language": "Hindi",
+    "title": "Singham",
+    "hero": "Ajay Devgn",
+    "heroine": "Kajal Aggarwal",
+    "songs": "Singham; Saathiyaa",
+    "dialogue": "Aata maajhi satakli!"
+  },
+  {
+    "id": 131,
+    "language": "Hindi",
+    "title": "Golmaal",
+    "hero": "Ajay Devgn",
+    "heroine": "Arshad Warsi; Sharman Joshi",
+    "songs": "Golmaal; Rehja Re",
+    "dialogue": "Golmaal hai bhai sab golmaal hai."
+  },
+  {
+    "id": 132,
+    "language": "Hindi",
+    "title": "Bhool Bhulaiyaa",
+    "hero": "Akshay Kumar",
+    "heroine": "Vidya Balan",
+    "songs": "Ami Je Tomar; Labon Ko",
+    "dialogue": "Main tantrik hoon."
+  },
+  {
+    "id": 133,
+    "language": "Hindi",
+    "title": "Hera Pheri",
+    "hero": "Akshay Kumar; Suniel Shetty; Paresh Rawal",
+    "heroine": "Tabu",
+    "songs": "Meri Duniya Tu Hi Re; Jab Bhi Koi Haseena",
+    "dialogue": "Utha le re baba!"
+  },
+  {
+    "id": 134,
+    "language": "Hindi",
+    "title": "Phir Hera Pheri",
+    "hero": "Akshay Kumar; Suniel Shetty",
+    "heroine": "Bipasha Basu; Rimi Sen",
+    "songs": "Mujhko Yaad Sataye Teri; Dil Nai Lagda",
+    "dialogue": "25 din mein paisa double."
+  },
+  {
+    "id": 135,
+    "language": "Hindi",
+    "title": "Welcome",
+    "hero": "Akshay Kumar; Nana Patekar",
+    "heroine": "Katrina Kaif",
+    "songs": "Uncha Lamba Kad; Kiya Kiya",
+    "dialogue": "Control Uday Control!"
+  },
+  {
+    "id": 136,
+    "language": "Hindi",
+    "title": "Garam Masala",
+    "hero": "Akshay Kumar; John Abraham",
+    "heroine": "Neha Dhupia; Daisy Bopanna",
+    "songs": "Falak Dekhun; Ada",
+    "dialogue": "-"
+  },
+  {
+    "id": 137,
+    "language": "Hindi",
+    "title": "OMG – Oh My God!",
+    "hero": "Akshay Kumar; Paresh Rawal",
+    "heroine": "Mithun Chakraborty",
+    "songs": "Go Go Govinda; Mere Nishaan",
+    "dialogue": "Bhagwan ko khush karna hai toh..."
+  },
+  {
+    "id": 138,
+    "language": "Hindi",
+    "title": "Border",
+    "hero": "Sunny Deol; Suniel Shetty",
+    "heroine": "Tabu; Pooja Bhatt",
+    "songs": "Sandese Aate Hain; Humein Jab Se Mohabbat",
+    "dialogue": "Jai Hind!"
+  },
+  {
+    "id": 139,
+    "language": "Hindi",
+    "title": "Gadar",
+    "hero": "Sunny Deol",
+    "heroine": "Ameesha Patel",
+    "songs": "Main Nikla Gaddi Leke; Udja Kale Kawan",
+    "dialogue": "Hindustan zindabad tha, zindabad hai..."
+  },
+  {
+    "id": 140,
+    "language": "Hindi",
+    "title": "Ghatak",
+    "hero": "Sunny Deol",
+    "heroine": "Meenakshi Seshadri",
+    "songs": "Nigahon Ne Chheda",
+    "dialogue": "Tarikh pe tarikh."
+  },
+  {
+    "id": 141,
+    "language": "Hindi",
+    "title": "Damini",
+    "hero": "Sunny Deol",
+    "heroine": "Meenakshi Seshadri",
+    "songs": "Bin Sajan Jhula Jhooloon",
+    "dialogue": "Tarikh pe tarikh!"
+  },
+  {
+    "id": 142,
+    "language": "Hindi",
+    "title": "Karan Arjun",
+    "hero": "Salman Khan; Shah Rukh Khan",
+    "heroine": "Mamta Kulkarni; Kajol",
+    "songs": "Yeh Bandhan To; Jaati Hoon Main",
+    "dialogue": "Mere Karan Arjun aayenge."
+  },
+  {
+    "id": 143,
+    "language": "Hindi",
+    "title": "Hum Aapke Hain Koun..!",
+    "hero": "Salman Khan",
+    "heroine": "Madhuri Dixit",
+    "songs": "Didi Tera Devar Deewana; Pehla Pehla Pyar",
+    "dialogue": "-"
+  },
+  {
+    "id": 144,
+    "language": "Hindi",
+    "title": "Hum Dil De Chuke Sanam",
+    "hero": "Salman Khan; Ajay Devgn",
+    "heroine": "Aishwarya Rai",
+    "songs": "Tadap Tadap; Aankhon Ki Gustakhiyan",
+    "dialogue": "-"
+  },
+  {
+    "id": 145,
+    "language": "Hindi",
+    "title": "Tere Naam",
+    "hero": "Salman Khan",
+    "heroine": "Bhumika Chawla",
+    "songs": "Tere Naam; Odhli Chunariya",
+    "dialogue": "-"
+  },
+  {
+    "id": 146,
+    "language": "Hindi",
+    "title": "Bajrangi Bhaijaan",
+    "hero": "Salman Khan",
+    "heroine": "Kareena Kapoor",
+    "songs": "Bhar Do Jholi Meri; Selfie Le Le Re",
+    "dialogue": "Bajrangi Bhaijaan ka naam kya hai?"
+  },
+  {
+    "id": 147,
+    "language": "Hindi",
+    "title": "Sultan",
+    "hero": "Salman Khan",
+    "heroine": "Anushka Sharma",
+    "songs": "Jag Ghoomeya; Sultan",
+    "dialogue": "Sultan ki body aur wrestler ki rooh hai."
+  },
+  {
+    "id": 148,
+    "language": "Hindi",
+    "title": "Tiger Zinda Hai",
+    "hero": "Salman Khan",
+    "heroine": "Katrina Kaif",
+    "songs": "Swag Se Karenge Sabka Swagat; Dil Diyan Gallan",
+    "dialogue": "-"
+  },
+  {
+    "id": 149,
+    "language": "Hindi",
+    "title": "Dabangg",
+    "hero": "Salman Khan",
+    "heroine": "Sonakshi Sinha",
+    "songs": "Hud Hud Dabangg; Munni Badnaam",
+    "dialogue": "Swagat nahi karoge aap hamara?"
+  },
+  {
+    "id": 150,
+    "language": "Hindi",
+    "title": "Wanted",
+    "hero": "Salman Khan",
+    "heroine": "Ayesha Takia",
+    "songs": "Mera Hi Jalwa; Le Le Mazaa Le",
+    "dialogue": "Ek baar jo maine commitment kar di..."
+  },
+  {
+    "id": 151,
+    "language": "Hindi",
+    "title": "Main Hoon Na",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Sushmita Sen; Amrita Rao",
+    "songs": "Main Hoon Na; Tumse Milke Dil Ka",
+    "dialogue": "Don't underestimate the power of a common man."
+  },
+  {
+    "id": 152,
+    "language": "Hindi",
+    "title": "Om Shanti Om",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Deepika Padukone",
+    "songs": "Deewangi Deewangi; Dard-E-Disco",
+    "dialogue": "Picture abhi baaki hai mere dost."
+  },
+  {
+    "id": 153,
+    "language": "Hindi",
+    "title": "Chennai Express",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Deepika Padukone",
+    "songs": "Lungi Dance; Titli",
+    "dialogue": "Don't underestimate the power of a common man."
+  },
+  {
+    "id": 154,
+    "language": "Hindi",
+    "title": "Raees",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Mahira Khan",
+    "songs": "Zaalima; Laila Main Laila",
+    "dialogue": "Baniye ka dimaag aur miyanbhai ka daring."
+  },
+  {
+    "id": 155,
+    "language": "Hindi",
+    "title": "Pathaan",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Deepika Padukone",
+    "songs": "Besharam Rang; Jhoome Jo Pathaan",
+    "dialogue": "Party Pathaan ke ghar mein rakhoge toh mehmaan nawazi ke liye Pathaan toh aayega hi."
+  },
+  {
+    "id": 156,
+    "language": "Hindi",
+    "title": "Jawan",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Nayanthara; Deepika Padukone",
+    "songs": "Chaleya; Zinda Banda",
+    "dialogue": "Bete ko haath lagane se pehle baap se baat kar."
+  },
+  {
+    "id": 157,
+    "language": "Hindi",
+    "title": "Dunki",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Taapsee Pannu",
+    "songs": "Lutt Putt Gaya; Nikle The Kabhi Hum Ghar Se",
+    "dialogue": "-"
+  },
+  {
+    "id": 158,
+    "language": "Hindi",
+    "title": "War",
+    "hero": "Hrithik Roshan; Tiger Shroff",
+    "heroine": "Vaani Kapoor",
+    "songs": "Ghungroo; Jai Jai Shivshankar",
+    "dialogue": "-"
+  },
+  {
+    "id": 159,
+    "language": "Hindi",
+    "title": "Krrish",
+    "hero": "Hrithik Roshan",
+    "heroine": "Priyanka Chopra",
+    "songs": "Pyaar Ki Ek Kahani; Dil Na Diya",
+    "dialogue": "Krrish!"
+  },
+  {
+    "id": 160,
+    "language": "Hindi",
+    "title": "Dhoom",
+    "hero": "Abhishek Bachchan; John Abraham",
+    "heroine": "Esha Deol",
+    "songs": "Dhoom Machale; Dilbara",
+    "dialogue": "Dhoom!"
+  },
+  {
+    "id": 161,
+    "language": "Hindi",
+    "title": "Dhoom 2",
+    "hero": "Hrithik Roshan; Abhishek Bachchan",
+    "heroine": "Aishwarya Rai",
+    "songs": "Dhoom Again; Crazy Kiya Re",
+    "dialogue": "-"
+  },
+  {
+    "id": 162,
+    "language": "Hindi",
+    "title": "Bunty Aur Babli",
+    "hero": "Abhishek Bachchan",
+    "heroine": "Rani Mukerji",
+    "songs": "Kajra Re; Nach Baliye",
+    "dialogue": "-"
+  },
+  {
+    "id": 163,
+    "language": "Hindi",
+    "title": "Guru",
+    "hero": "Abhishek Bachchan",
+    "heroine": "Aishwarya Rai",
+    "songs": "Tere Bina; Barso Re",
+    "dialogue": "Gurukant Desai."
+  },
+  {
+    "id": 164,
+    "language": "Hindi",
+    "title": "Paa",
+    "hero": "Amitabh Bachchan; Abhishek Bachchan",
+    "heroine": "Vidya Balan",
+    "songs": "Mere Paa; Ud Jaane Do",
+    "dialogue": "-"
+  },
+  {
+    "id": 165,
+    "language": "Hindi",
+    "title": "Pink",
+    "hero": "Amitabh Bachchan",
+    "heroine": "Taapsee Pannu",
+    "songs": "Kaari Kaari; Jeenay De Mujhe",
+    "dialogue": "No means no."
+  },
+  {
+    "id": 166,
+    "language": "Hindi",
+    "title": "Piku",
+    "hero": "Amitabh Bachchan; Irrfan Khan",
+    "heroine": "Deepika Padukone",
+    "songs": "Journey Song; Bezubaan",
+    "dialogue": "-"
+  },
+  {
+    "id": 167,
+    "language": "Hindi",
+    "title": "Andhadhun",
+    "hero": "Ayushmann Khurrana",
+    "heroine": "Radhika Apte; Tabu",
+    "songs": "Naina Da Kya Kasoor; Aap Se Milkar",
+    "dialogue": "-"
+  },
+  {
+    "id": 168,
+    "language": "Hindi",
+    "title": "Article 15",
+    "hero": "Ayushmann Khurrana",
+    "heroine": "Isha Talwar",
+    "songs": "Shuru Karein Kya; Naina Yeh",
+    "dialogue": "-"
+  },
+  {
+    "id": 169,
+    "language": "Hindi",
+    "title": "Dream Girl",
+    "hero": "Ayushmann Khurrana",
+    "heroine": "Nushrratt Bharuccha",
+    "songs": "Radhe Radhe; Dil Ka Telephone",
+    "dialogue": "-"
+  },
+  {
+    "id": 170,
+    "language": "Hindi",
+    "title": "Badhaai Ho",
+    "hero": "Ayushmann Khurrana",
+    "heroine": "Sanya Malhotra",
+    "songs": "Morni Banke; Badhaaiyan Tenu",
+    "dialogue": "-"
+  },
+  {
+    "id": 171,
+    "language": "Hindi",
+    "title": "Stree",
+    "hero": "Rajkummar Rao",
+    "heroine": "Shraddha Kapoor",
+    "songs": "Milegi Milegi; Kamariya",
+    "dialogue": "O Stree kal aana."
+  },
+  {
+    "id": 172,
+    "language": "Hindi",
+    "title": "Bareilly Ki Barfi",
+    "hero": "Ayushmann Khurrana; Rajkummar Rao",
+    "heroine": "Kriti Sanon",
+    "songs": "Nazm Nazm; Sweety Tera Drama",
+    "dialogue": "-"
+  },
+  {
+    "id": 173,
+    "language": "Hindi",
+    "title": "Queen",
+    "hero": "Rajkummar Rao",
+    "heroine": "Kangana Ranaut",
+    "songs": "London Thumakda; Hungama Ho Gaya",
+    "dialogue": "Mera pati mujhe chhod ke chala gaya."
+  },
+  {
+    "id": 174,
+    "language": "Hindi",
+    "title": "Tanu Weds Manu",
+    "hero": "R. Madhavan",
+    "heroine": "Kangana Ranaut",
+    "songs": "Sadi Gali; Rangrez",
+    "dialogue": "-"
+  },
+  {
+    "id": 175,
+    "language": "Hindi",
+    "title": "Tanu Weds Manu Returns",
+    "hero": "R. Madhavan",
+    "heroine": "Kangana Ranaut",
+    "songs": "Banno; Ghani Bawri",
+    "dialogue": "-"
+  },
+  {
+    "id": 176,
+    "language": "Hindi",
+    "title": "Vicky Donor",
+    "hero": "Ayushmann Khurrana",
+    "heroine": "Yami Gautam",
+    "songs": "Pani Da Rang; Rum Whisky",
+    "dialogue": "-"
+  },
+  {
+    "id": 177,
+    "language": "Hindi",
+    "title": "Article 370",
+    "hero": "Yami Gautam",
+    "heroine": "Priyamani",
+    "songs": "Dua; Ishq Hai",
+    "dialogue": "-"
+  },
+  {
+    "id": 178,
+    "language": "Hindi",
+    "title": "Uri: The Surgical Strike",
+    "hero": "Vicky Kaushal",
+    "heroine": "Yami Gautam",
+    "songs": "Challa; Jagga Jiteya",
+    "dialogue": "How's the josh?"
+  },
+  {
+    "id": 179,
+    "language": "Hindi",
+    "title": "Sam Bahadur",
+    "hero": "Vicky Kaushal",
+    "heroine": "Sanya Malhotra; Fatima Sana Shaikh",
+    "songs": "Banda; Itni Si Baat",
+    "dialogue": "-"
+  },
+  {
+    "id": 180,
+    "language": "Hindi",
+    "title": "Masaan",
+    "hero": "Vicky Kaushal",
+    "heroine": "Shweta Tripathi",
+    "songs": "Tu Kisi Rail Si; Mann Kasturi",
+    "dialogue": "-"
+  },
+  {
+    "id": 181,
+    "language": "Hindi",
+    "title": "Raazi",
+    "hero": "Vicky Kaushal",
+    "heroine": "Alia Bhatt",
+    "songs": "Ae Watan; Dilbaro",
+    "dialogue": "Aaj se mera ghar tumhara hai."
+  },
+  {
+    "id": 182,
+    "language": "Hindi",
+    "title": "Gully Boy",
+    "hero": "Ranveer Singh",
+    "heroine": "Alia Bhatt",
+    "songs": "Apna Time Aayega; Mere Gully Mein",
+    "dialogue": "Apna time aayega."
+  },
+  {
+    "id": 183,
+    "language": "Hindi",
+    "title": "Padmaavat",
+    "hero": "Ranveer Singh; Shahid Kapoor",
+    "heroine": "Deepika Padukone",
+    "songs": "Ghoomar; Khalibali",
+    "dialogue": "-"
+  },
+  {
+    "id": 184,
+    "language": "Hindi",
+    "title": "Bajirao Mastani",
+    "hero": "Ranveer Singh",
+    "heroine": "Deepika Padukone; Priyanka Chopra",
+    "songs": "Malhari; Deewani Mastani",
+    "dialogue": "-"
+  },
+  {
+    "id": 185,
+    "language": "Hindi",
+    "title": "Simmba",
+    "hero": "Ranveer Singh",
+    "heroine": "Sara Ali Khan",
+    "songs": "Aankh Marey; Mera Wala Dance",
+    "dialogue": "Aala re aala Simmba aala."
+  },
+  {
+    "id": 186,
+    "language": "Hindi",
+    "title": "Rocky Aur Rani Kii Prem Kahaani",
+    "hero": "Ranveer Singh",
+    "heroine": "Alia Bhatt",
+    "songs": "What Jhumka?; Tum Kya Mile",
+    "dialogue": "-"
+  },
+  {
+    "id": 187,
+    "language": "Hindi",
+    "title": "Kapoor & Sons",
+    "hero": "Sidharth Malhotra; Fawad Khan",
+    "heroine": "Alia Bhatt",
+    "songs": "Kar Gayi Chull; Bolna",
+    "dialogue": "-"
+  },
+  {
+    "id": 188,
+    "language": "Hindi",
+    "title": "Student of the Year",
+    "hero": "Sidharth Malhotra; Varun Dhawan",
+    "heroine": "Alia Bhatt",
+    "songs": "Radha; Ishq Wala Love",
+    "dialogue": "-"
+  },
+  {
+    "id": 189,
+    "language": "Hindi",
+    "title": "Brahmāstra",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Alia Bhatt",
+    "songs": "Kesariya; Deva Deva",
+    "dialogue": "-"
+  },
+  {
+    "id": 190,
+    "language": "Hindi",
+    "title": "Animal",
+    "hero": "Ranbir Kapoor",
+    "heroine": "Rashmika Mandanna",
+    "songs": "Arjan Vailly; Hua Main",
+    "dialogue": "Papa meri jaan."
+  },
+  {
+    "id": 191,
+    "language": "Hindi",
+    "title": "Stree 2",
+    "hero": "Rajkummar Rao",
+    "heroine": "Shraddha Kapoor",
+    "songs": "Aaj Ki Raat; Aayi Nai",
+    "dialogue": "-"
+  },
+  {
+    "id": 192,
+    "language": "Hindi",
+    "title": "Bhool Bhulaiyaa 2",
+    "hero": "Kartik Aaryan",
+    "heroine": "Kiara Advani; Tabu",
+    "songs": "Ami Je Tomar; Teri Aankhen Bhool Bhulaiyaa",
+    "dialogue": "-"
+  },
+  {
+    "id": 193,
+    "language": "Hindi",
+    "title": "Bhool Bhulaiyaa 3",
+    "hero": "Kartik Aaryan",
+    "heroine": "Triptii Dimri; Madhuri Dixit",
+    "songs": "Ami Je Tomar; Jaana Samjho Na",
+    "dialogue": "-"
+  },
+  {
+    "id": 194,
+    "language": "Hindi",
+    "title": "Sonu Ke Titu Ki Sweety",
+    "hero": "Kartik Aaryan",
+    "heroine": "Nushrratt Bharuccha; Sunny Singh",
+    "songs": "Dil Chori; Bom Diggy Diggy",
+    "dialogue": "Bromance."
+  },
+  {
+    "id": 195,
+    "language": "Hindi",
+    "title": "Pyaar Ka Punchnama",
+    "hero": "Kartik Aaryan",
+    "heroine": "Nushrratt Bharuccha; Sonnalli Seygall",
+    "songs": "Koi Jaaye Jo Vrindavan; Abhi Abhi",
+    "dialogue": "-"
+  },
+  {
+    "id": 196,
+    "language": "Hindi",
+    "title": "Bhaag Milkha Bhaag",
+    "hero": "Farhan Akhtar",
+    "heroine": "Sonam Kapoor",
+    "songs": "Zinda; Maston Ka Jhund",
+    "dialogue": "Bhaag Milkha Bhaag!"
+  },
+  {
+    "id": 197,
+    "language": "Hindi",
+    "title": "Lakshya",
+    "hero": "Hrithik Roshan",
+    "heroine": "Preity Zinta",
+    "songs": "Main Aisa Kyun Hoon; Kandhon Se Milte Hain Kandhe",
+    "dialogue": "-"
+  },
+  {
+    "id": 198,
+    "language": "Hindi",
+    "title": "Swades",
+    "hero": "Shah Rukh Khan",
+    "heroine": "Gayatri Joshi",
+    "songs": "Yeh Tara Woh Tara; Yun Hi Chala Chal",
+    "dialogue": "-"
+  },
+  {
+    "id": 199,
+    "language": "English",
+    "title": "Titanic",
+    "hero": "Leonardo DiCaprio",
+    "heroine": "Kate Winslet",
+    "songs": "My Heart Will Go On",
+    "dialogue": "I'm the king of the world!"
+  },
+  {
+    "id": 200,
+    "language": "English",
+    "title": "The Godfather",
+    "hero": "Marlon Brando; Al Pacino",
+    "heroine": "Diane Keaton",
+    "songs": "Speak Softly Love",
+    "dialogue": "I'm gonna make him an offer he can't refuse."
+  },
+  {
+    "id": 201,
+    "language": "English",
+    "title": "The Shawshank Redemption",
+    "hero": "Tim Robbins",
+    "heroine": "-",
+    "songs": "-",
+    "dialogue": "Hope is a good thing."
+  },
+  {
+    "id": 202,
+    "language": "English",
+    "title": "Forrest Gump",
+    "hero": "Tom Hanks",
+    "heroine": "Robin Wright",
+    "songs": "Forrest Gump Suite",
+    "dialogue": "Life is like a box of chocolates."
+  },
+  {
+    "id": 203,
+    "language": "English",
+    "title": "The Dark Knight",
+    "hero": "Christian Bale",
+    "heroine": "Maggie Gyllenhaal",
+    "songs": "A Dark Knight; Why So Serious?",
+    "dialogue": "Why so serious?"
+  },
+  {
+    "id": 204,
+    "language": "English",
+    "title": "Inception",
+    "hero": "Leonardo DiCaprio",
+    "heroine": "Marion Cotillard",
+    "songs": "Time; Dream Is Collapsing",
+    "dialogue": "You mustn't be afraid to dream a little bigger."
+  },
+  {
+    "id": 205,
+    "language": "English",
+    "title": "Interstellar",
+    "hero": "Matthew McConaughey",
+    "heroine": "Anne Hathaway",
+    "songs": "Cornfield Chase; No Time for Caution",
+    "dialogue": "Love is the one thing we're capable of perceiving."
+  },
+  {
+    "id": 206,
+    "language": "English",
+    "title": "The Matrix",
+    "hero": "Keanu Reeves",
+    "heroine": "Carrie-Anne Moss",
+    "songs": "Wake Up; Clubbed to Death",
+    "dialogue": "There is no spoon."
+  },
+  {
+    "id": 207,
+    "language": "English",
+    "title": "Avengers: Endgame",
+    "hero": "Robert Downey Jr.; Chris Evans",
+    "heroine": "Scarlett Johansson; Brie Larson",
+    "songs": "Portals; Dear Mr. Fantasy",
+    "dialogue": "I am Iron Man."
+  },
+  {
+    "id": 208,
+    "language": "English",
+    "title": "Avengers: Infinity War",
+    "hero": "Robert Downey Jr.; Chris Hemsworth",
+    "heroine": "Scarlett Johansson; Zoe Saldana",
+    "songs": "The Avengers; Forge",
+    "dialogue": "I don't feel so good."
+  },
+  {
+    "id": 209,
+    "language": "English",
+    "title": "Iron Man",
+    "hero": "Robert Downey Jr.",
+    "heroine": "Gwyneth Paltrow",
+    "songs": "Iron Man; Driving With the Top Down",
+    "dialogue": "I am Iron Man."
+  },
+  {
+    "id": 210,
+    "language": "English",
+    "title": "Spider-Man",
+    "hero": "Tobey Maguire",
+    "heroine": "Kirsten Dunst",
+    "songs": "Hero; Raindrops Keep Fallin' on My Head",
+    "dialogue": "With great power comes great responsibility."
+  },
+  {
+    "id": 211,
+    "language": "English",
+    "title": "The Amazing Spider-Man",
+    "hero": "Andrew Garfield",
+    "heroine": "Emma Stone",
+    "songs": "It's On Again; Song for You",
+    "dialogue": "-"
+  },
+  {
+    "id": 212,
+    "language": "English",
+    "title": "Spider-Man: No Way Home",
+    "hero": "Tom Holland",
+    "heroine": "Zendaya",
+    "songs": "The Magic Number; Portal Fight",
+    "dialogue": "With great power comes great responsibility."
+  },
+  {
+    "id": 213,
+    "language": "English",
+    "title": "Black Panther",
+    "hero": "Chadwick Boseman",
+    "heroine": "Lupita Nyong'o",
+    "songs": "All the Stars; Pray for Me",
+    "dialogue": "Wakanda Forever!"
+  },
+  {
+    "id": 214,
+    "language": "English",
+    "title": "Doctor Strange",
+    "hero": "Benedict Cumberbatch",
+    "heroine": "Rachel McAdams",
+    "songs": "The Master of the Mystic Arts",
+    "dialogue": "Dormammu, I've come to bargain."
+  },
+  {
+    "id": 215,
+    "language": "English",
+    "title": "Thor: Ragnarok",
+    "hero": "Chris Hemsworth",
+    "heroine": "Tessa Thompson",
+    "songs": "Immigrant Song; The Revolution Has Begun",
+    "dialogue": "Get help!"
+  },
+  {
+    "id": 216,
+    "language": "English",
+    "title": "Guardians of the Galaxy",
+    "hero": "Chris Pratt",
+    "heroine": "Zoe Saldana",
+    "songs": "Come and Get Your Love; Hooked on a Feeling",
+    "dialogue": "I am Groot."
+  },
+  {
+    "id": 217,
+    "language": "English",
+    "title": "Jurassic Park",
+    "hero": "Sam Neill",
+    "heroine": "Laura Dern",
+    "songs": "Theme from Jurassic Park",
+    "dialogue": "Life finds a way."
+  },
+  {
+    "id": 218,
+    "language": "English",
+    "title": "Jaws",
+    "hero": "Roy Scheider",
+    "heroine": "Lorraine Gary",
+    "songs": "Main Theme",
+    "dialogue": "You're gonna need a bigger boat."
+  },
+  {
+    "id": 219,
+    "language": "English",
+    "title": "Star Wars: A New Hope",
+    "hero": "Mark Hamill; Harrison Ford",
+    "heroine": "Carrie Fisher",
+    "songs": "Main Title; Cantina Band",
+    "dialogue": "May the Force be with you."
+  },
+  {
+    "id": 220,
+    "language": "English",
+    "title": "The Empire Strikes Back",
+    "hero": "Mark Hamill; Harrison Ford",
+    "heroine": "Carrie Fisher",
+    "songs": "Imperial March; Yoda's Theme",
+    "dialogue": "I am your father."
+  },
+  {
+    "id": 221,
+    "language": "English",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "hero": "Daniel Radcliffe",
+    "heroine": "Emma Watson",
+    "songs": "Hedwig's Theme; Harry's Wondrous World",
+    "dialogue": "You're a wizard, Harry."
+  },
+  {
+    "id": 222,
+    "language": "English",
+    "title": "Harry Potter and the Deathly Hallows – Part 2",
+    "hero": "Daniel Radcliffe",
+    "heroine": "Emma Watson",
+    "songs": "Lily's Theme; Courtyard Apocalypse",
+    "dialogue": "After all this time? Always."
+  },
+  {
+    "id": 223,
+    "language": "English",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "hero": "Elijah Wood; Ian McKellen",
+    "heroine": "Liv Tyler",
+    "songs": "May It Be; Concerning Hobbits",
+    "dialogue": "You shall not pass!"
+  },
+  {
+    "id": 224,
+    "language": "English",
+    "title": "The Lord of the Rings: The Return of the King",
+    "hero": "Elijah Wood; Viggo Mortensen",
+    "heroine": "Liv Tyler",
+    "songs": "Into the West; The Steward of Gondor",
+    "dialogue": "My precious."
+  },
+  {
+    "id": 225,
+    "language": "English",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "hero": "Johnny Depp",
+    "heroine": "Keira Knightley",
+    "songs": "He's a Pirate; Yo Ho",
+    "dialogue": "Why is the rum gone?"
+  },
+  {
+    "id": 226,
+    "language": "English",
+    "title": "The Lion King",
+    "hero": "Matthew Broderick",
+    "heroine": "Moira Kelly",
+    "songs": "Circle of Life; Hakuna Matata",
+    "dialogue": "Hakuna Matata."
+  },
+  {
+    "id": 227,
+    "language": "English",
+    "title": "Toy Story",
+    "hero": "Tom Hanks; Tim Allen",
+    "heroine": "Annie Potts",
+    "songs": "You've Got a Friend in Me",
+    "dialogue": "To infinity and beyond!"
+  },
+  {
+    "id": 228,
+    "language": "English",
+    "title": "Finding Nemo",
+    "hero": "Albert Brooks",
+    "heroine": "Ellen DeGeneres",
+    "songs": "Beyond the Sea; Just Keep Swimming",
+    "dialogue": "Just keep swimming."
+  },
+  {
+    "id": 229,
+    "language": "English",
+    "title": "Up",
+    "hero": "Ed Asner",
+    "heroine": "-",
+    "songs": "Married Life; Up with End Credits",
+    "dialogue": "Adventure is out there!"
+  },
+  {
+    "id": 230,
+    "language": "English",
+    "title": "Frozen",
+    "hero": "Kristen Bell; Jonathan Groff",
+    "heroine": "Idina Menzel",
+    "songs": "Let It Go; Do You Want to Build a Snowman?",
+    "dialogue": "Let it go!"
+  },
+  {
+    "id": 231,
+    "language": "English",
+    "title": "The Incredibles",
+    "hero": "Craig T. Nelson",
+    "heroine": "Holly Hunter",
+    "songs": "The Incredits; Life's Incredible Again",
+    "dialogue": "Where is my super suit?"
+  },
+  {
+    "id": 232,
+    "language": "English",
+    "title": "Avatar",
+    "hero": "Sam Worthington",
+    "heroine": "Zoe Saldana",
+    "songs": "I See You; Jake Enters His Avatar World",
+    "dialogue": "I see you."
+  },
+  {
+    "id": 233,
+    "language": "English",
+    "title": "Gladiator",
+    "hero": "Russell Crowe",
+    "heroine": "Connie Nielsen",
+    "songs": "Now We Are Free; The Battle",
+    "dialogue": "Are you not entertained?"
+  },
+  {
+    "id": 234,
+    "language": "English",
+    "title": "Braveheart",
+    "hero": "Mel Gibson",
+    "heroine": "Sophie Marceau",
+    "songs": "For the Love of a Princess",
+    "dialogue": "They may take our lives, but they'll never take our freedom!"
+  },
+  {
+    "id": 235,
+    "language": "English",
+    "title": "Rocky",
+    "hero": "Sylvester Stallone",
+    "heroine": "Talia Shire",
+    "songs": "Gonna Fly Now; Eye of the Tiger",
+    "dialogue": "Yo, Adrian!"
+  },
+  {
+    "id": 236,
+    "language": "English",
+    "title": "Terminator 2: Judgment Day",
+    "hero": "Arnold Schwarzenegger",
+    "heroine": "Linda Hamilton",
+    "songs": "You Could Be Mine",
+    "dialogue": "I'll be back."
+  },
+  {
+    "id": 237,
+    "language": "English",
+    "title": "The Terminator",
+    "hero": "Arnold Schwarzenegger",
+    "heroine": "Linda Hamilton",
+    "songs": "The Terminator Theme",
+    "dialogue": "I'll be back."
+  },
+  {
+    "id": 238,
+    "language": "English",
+    "title": "The Silence of the Lambs",
+    "hero": "Anthony Hopkins",
+    "heroine": "Jodie Foster",
+    "songs": "American Girl; Goodbye Horses",
+    "dialogue": "Hello, Clarice."
+  },
+  {
+    "id": 239,
+    "language": "English",
+    "title": "The Wolf of Wall Street",
+    "hero": "Leonardo DiCaprio",
+    "heroine": "Margot Robbie",
+    "songs": "Sail; Dust My Broom",
+    "dialogue": "Sell me this pen."
+  },
+  {
+    "id": 240,
+    "language": "English",
+    "title": "The Social Network",
+    "hero": "Jesse Eisenberg",
+    "heroine": "Rooney Mara",
+    "songs": "Baby, You're a Rich Man; In Motion",
+    "dialogue": "You don't get to 500 million friends without making a few enemies."
+  },
+  {
+    "id": 241,
+    "language": "English",
+    "title": "The Hangover",
+    "hero": "Bradley Cooper; Ed Helms",
+    "heroine": "Heather Graham",
+    "songs": "Stu's Song; Right Round",
+    "dialogue": "We're going to Vegas!"
+  },
+  {
+    "id": 242,
+    "language": "English",
+    "title": "Home Alone",
+    "hero": "Macaulay Culkin",
+    "heroine": "Catherine O'Hara",
+    "songs": "Somewhere in My Memory; Rockin' Around the Christmas Tree",
+    "dialogue": "Keep the change, ya filthy animal."
+  },
+  {
+    "id": 243,
+    "language": "English",
+    "title": "The Pursuit of Happyness",
+    "hero": "Will Smith",
+    "heroine": "Thandiwe Newton",
+    "songs": "A Father's Way; Higher Ground",
+    "dialogue": "Don't ever let somebody tell you you can't do something."
+  },
+  {
+    "id": 244,
+    "language": "English",
+    "title": "The Truman Show",
+    "hero": "Jim Carrey",
+    "heroine": "Laura Linney",
+    "songs": "Truman Sleeps; Romantic Comedy",
+    "dialogue": "Good morning, and in case I don't see ya..."
+  },
+  {
+    "id": 245,
+    "language": "English",
+    "title": "The Prestige",
+    "hero": "Hugh Jackman",
+    "heroine": "Scarlett Johansson",
+    "songs": "Are You Watching Closely?; The Prestige",
+    "dialogue": "Are you watching closely?"
+  },
+  {
+    "id": 246,
+    "language": "English",
+    "title": "The Departed",
+    "hero": "Leonardo DiCaprio; Matt Damon",
+    "heroine": "Vera Farmiga",
+    "songs": "I'm Shipping Up to Boston; Comfortably Numb",
+    "dialogue": "I'm the guy who does his job."
+  },
+  {
+    "id": 247,
+    "language": "English",
+    "title": "The Green Mile",
+    "hero": "Tom Hanks",
+    "heroine": "Patricia Clarkson",
+    "songs": "Cheek to Cheek; The Green Mile",
+    "dialogue": "I'm tired, boss."
+  }
+]
